@@ -21,7 +21,7 @@ class ProdukController extends Controller
     }
 
     // STORE: Menyimpan produk baru (bisa untuk handle modal tambah)
-    public function store(Request $request)
+    public function store(Request $request, Produk $produk)
     {
         $request->validate([
             'nama_produk' => 'required|string|max:100',
